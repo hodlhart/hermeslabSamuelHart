@@ -1,4 +1,8 @@
-# hermeslabSamuelHart
+# INF601 - Advanced Programming in Python
+# Samuel Hart
+# Hermes Lab
+
+## hermeslabSamuelHart
 
 INF 601 Hermes Lab: a persistent Hermes agent on the course server, taught one reusable
 skill, and directed through three multi-step automation tasks.
