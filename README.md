@@ -206,20 +206,24 @@ write tool proposes rather than acts.
 
 ## AI Usage
 
-- What the agent did. On the course server it ran every command in `runs/`, read the
-  inputs, wrote the three output files, and created each run folder by following
-  `capture-run`. The session logs are its own record.
-- What I decided and specified. I chose the three tasks, staged the three input files,
-  wrote every prompt, and checked each result against `tasks/ground-truth.md` before
-  accepting it.
-- What I corrected. The failed first attempt is in `runs/00-first-attempt/`. The invented
-  disk figure, the made-up `/proc/stat` command, and the claim that the table had not been
-  provided are in the task session logs with the corrections that followed. My own wrong
-  summary of the log task is corrected in `runs/02-log-triage/correction.md`.
-- What a local assistant did. I used a Hermes instance on my own machine to help phrase the
-  single-command prompts, to export the session logs from the agent's `state.db`, and to
-  diff each answer against the staged data. I reviewed every exchange before committing
-  it. The work recorded in `runs/` is the lab agent's, not the local assistant's.
+**What AI was used for.** On the course server, the lab agent ran every command in
+`runs/`, read the inputs, wrote the three output files, and created each run folder by
+following `capture-run`. The session logs are its own record. A local Hermes instance
+helped phrase the single-command prompts, export the session logs from the agent's
+`state.db`, and diff each answer against the staged data.
+
+**What I wrote myself.** I chose the three tasks, staged the three input files, wrote
+every prompt, and wrote this README. I specified the rules the skill had to follow and
+the checks each result had to pass. The agent wrote the skill file and the run
+transcripts under that direction. The work recorded in `runs/` is the lab agent's, not
+the local assistant's.
+
+**What I changed in the AI-generated output.** The failed first attempt is in
+`runs/00-first-attempt/`. I rejected it and corrected the invented disk figure, the
+made-up `/proc/stat` command, and the claim that the table had not been provided; the
+corrections are in the task session logs. I also corrected my own wrong summary of the
+log task in `runs/02-log-triage/correction.md`. Every final number was checked against
+the answer key before I accepted it.
 
 ## Notes
 
